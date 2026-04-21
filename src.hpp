@@ -47,7 +47,7 @@ private:
             double rj = monitor->get_r(j);
             Vec delta_pos = pos_cur - pj;
             Vec delta_v = vtest - vj;
-            double project = delta_pos.dot(delta_v);
+            double project = (-delta_pos).dot(delta_v);
             if (project >= 0) {
                 continue;
             }
