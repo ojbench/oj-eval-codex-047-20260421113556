@@ -1,7 +1,8 @@
 #ifndef PPCA_SRC_HPP
 #define PPCA_SRC_HPP
 #include math.h
-#include monitor.h
+
+class Monitor; // forward declaration
 
 class Controller {
 
